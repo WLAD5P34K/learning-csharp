@@ -1,0 +1,46 @@
+# C# / .NET
+bin/
+obj/
+*.dll
+*.exe
+*.pdb
+*.user
+*.suo
+*.cache
+
+# NuGet
+packages/
+*.nupkg
+
+# Build
+[Dd]ebug/
+[Rr]elease/
+x64/
+x86/
+build/
+
+# IDE
+.vs/
+.vscode/
+*.sln.docstates
+*.csproj.user
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Unity (falls relevant)
+Library/
+Temp/
+Logs/
+UserSettings/
+
+# Abacus AI metadata
+.abacus.donotdelete
